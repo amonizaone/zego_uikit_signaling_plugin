@@ -12,15 +12,15 @@ dependencies:
   flutter:
     sdk: flutter
 
-  zego_plugin_adapter: ^2.13.12
+  zego_plugin_adapter: ^2.14.2
 
-  zego_zim: ^2.21.1+1
+  zego_zim: ^2.27.0
   zego_zpns: ^2.8.0
   zego_callkit: ^1.0.0+4
 
   flutter_logs_yoer: ^2.2.1
   plugin_platform_interface: ^2.1.8
-  shared_preferences: ^2.2.3
+  shared_preferences: ^2.5.4
 
 dev_dependencies:
   flutter_test:
